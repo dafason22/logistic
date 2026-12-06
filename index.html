@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasi Logistics | Transport & Freight, Dar es Salaam</title>
+<style>
+:root{--cream:#f5efe3;--ink:#1b1b1b;--orange:#c2571a;--line:#d9d0bd;--muted:#5b574d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink);line-height:1.6}
+img{display:block;width:100%;height:100%;object-fit:cover;background:#cfc6b2}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--cream);position:sticky;top:0;z-index:5}
+.nav{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:bold;font-size:1.25rem;letter-spacing:.5px}
+.logo span{color:var(--orange)}
+nav a{margin-left:24px;font-family:Arial,sans-serif;font-size:1.05rem}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-block;border-radius:6px;background:var(--orange);color:#fff;padding:12px 24px;font-family:Arial,sans-serif;font-size:.95rem;border:0;cursor:pointer}
+.btn:hover{background:#a24512}
+.btn.dark{background:var(--ink)}
+.hero{display:flex;align-items:center;height:calc(100vh - 65px);min-height:480px;background:linear-gradient(90deg,rgba(27,27,27,.8) 0%,rgba(27,27,27,.35) 45%,rgba(27,27,27,0) 70%),url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1800&q=75') center/cover no-repeat #3a3a3a;color:#fff}
+.hero .txt{padding:0 20px 0 max(20px,calc((100vw - 1100px)/2 + 20px));max-width:620px;display:flex;flex-direction:column;gap:18px}
+.hero h1{font-size:3.2rem;line-height:1.15}
+.hero p{color:#e8e1d0;font-size:1.15rem;max-width:520px}
+section{padding:64px 0}
+h2{font-size:1.9rem;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:32px;max-width:560px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.card.t{border-top:4px solid var(--orange)}.card.t .b{padding:22px 18px}
+.card .pic{height:180px}
+.card div.b{padding:18px}
+.card h3{margin-bottom:6px;font-size:1.15rem}
+.card p{font-size:.95rem;color:var(--muted)}
+.stats{color:var(--ink);padding:40px 0;border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:10px}
+.stats b{display:block;font-size:2rem;color:var(--orange)}
+.stats span{font-family:Arial,sans-serif;font-size:.85rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about .pic{height:340px}
+.about ul{margin:14px 0 22px 18px;color:var(--muted)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.person .pic{height:260px;margin-bottom:10px}
+.person small{color:var(--muted);font-family:Arial,sans-serif}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:12px}
+input,select,textarea{border-radius:6px;padding:12px;border:1px solid var(--line);background:#fff;font-size:1rem;font-family:Arial,sans-serif;width:100%}
+footer{background:var(--ink);color:#bdb6a5;padding:26px 0;font-family:Arial,sans-serif;font-size:.85rem;text-align:center}
+h2.c,.c{text-align:center}.sub.c{margin-left:auto;margin-right:auto}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-left:3px solid var(--orange);padding-left:14px}
+.step b{font-size:1.6rem;color:var(--orange)}
+.step p{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-family:Arial,sans-serif;font-size:.92rem}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--ink);color:var(--cream);font-weight:normal}
+.tw{overflow-x:auto;border-radius:8px}
+.fleet,.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fleet .card .b ul{list-style:none;font-family:Arial,sans-serif;font-size:.88rem;color:var(--muted);margin-top:8px}
+.fleet li{padding:4px 0;border-bottom:1px dashed var(--line)}
+.q{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px}
+.q p{font-style:italic;margin-bottom:12px}
+.q small{font-family:Arial,sans-serif;color:var(--muted)}
+details{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:bold}
+details p{margin-top:8px;color:var(--muted);font-size:.95rem}
+.cta{background:var(--orange);color:#fff;text-align:center;padding:50px 20px}
+.cta h2{margin-bottom:10px}
+.cta .btn{background:var(--ink);margin-top:14px}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;text-align:left;max-width:1100px;margin:0 auto 20px;padding:0 20px}
+.fcols b{color:var(--cream);display:block;margin-bottom:8px}
+.fcols a{display:block;padding:2px 0}
+@media(max-width:800px){
+ .fleet,.quotes,.fcols{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
+ .hero,.about,.contact{grid-template-columns:1fr}
+ .hero{background:linear-gradient(0deg,rgba(27,27,27,.85) 0%,rgba(27,27,27,.2) 70%),url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1000&q=75') center/cover no-repeat #3a3a3a;align-items:flex-end;padding-bottom:30px}
+ .hero .txt{padding:0 20px}
+ .hero h1{font-size:2.1rem}
+ .cards,.team{grid-template-columns:1fr}
+ .stats .wrap{grid-template-columns:1fr 1fr}
+ nav a{margin-left:12px;font-size:.9rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#">KASI<span>.</span>LOGISTICS</a>
+  <nav><a href="#services">Services</a><a href="#routes">Routes</a><a href="#fleet">Fleet</a><a href="#about">About</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+ </div>
+</header>
+
+<div class="hero">
+ <div class="txt">
+  <h1>We move your goods, safe and on time.</h1>
+  <p>Road freight, warehousing and port clearing across Tanzania and into Kenya, Uganda, Zambia and the DRC. One call, we handle the rest.</p>
+  <div><a class="btn" href="#contact">Get a quote</a></div>
+ </div>
+</div>
+
+<div class="stats"><div class="wrap">
+ <div><b>12+</b><span>Years on the road</span></div>
+ <div><b>60</b><span>Trucks in our fleet</span></div>
+ <div><b>5</b><span>Countries covered</span></div>
+ <div><b>98%</b><span>Delivered on time</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+ <h2>What we do</h2>
+ <p class="sub">Simple services, no hidden charges. Tell us what you are moving and where it is going.</p>
+ <div class="cards">
+  <div class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=70" alt="Road freight"></div><div class="b"><h3>Road Freight</h3><p>Full and part loads, local and cross-border, with trackers on every truck.</p></div></div>
+  <div class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=70" alt="Warehouse"></div><div class="b"><h3>Warehousing</h3><p>Secure storage near the port, with stock counts and same-day dispatch.</p></div></div>
+  <div class="card"><div class="pic"><img src="https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=800&q=70" alt="Port containers"></div><div class="b"><h3>Port & Clearing</h3><p>Customs clearing and container pickup from Dar es Salaam port.</p></div></div>
+  <div class="card t"><div class="b"><h3>Cross-Border Transit</h3><p>Trucks to Nairobi, Kampala, Lusaka and Lubumbashi with all transit papers sorted before departure.</p></div></div>
+  <div class="card t"><div class="b"><h3>Courier & Last Mile</h3><p>Small parcels and urgent documents delivered within Dar es Salaam the same day.</p></div></div>
+  <div class="card t"><div class="b"><h3>Heavy & Special Cargo</h3><p>Machinery, building materials and oversized loads on low-bed and flatbed trucks.</p></div></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <h2 class="c">How it works</h2>
+ <p class="sub c">Four simple steps from your call to delivery.</p>
+ <div class="steps">
+  <div class="step"><b>01</b><h3>Request</h3><p>Call us or fill the form with what you are moving and where.</p></div>
+  <div class="step"><b>02</b><h3>Quote</h3><p>We send a clear price and a pickup date, usually the same day.</p></div>
+  <div class="step"><b>03</b><h3>Pickup & Transit</h3><p>Our driver collects the load and you get updates along the way.</p></div>
+  <div class="step"><b>04</b><h3>Delivery</h3><p>Goods arrive, the receiver signs, and you get the delivery note.</p></div>
+ </div>
+</div></section>
+
+<section id="routes" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+ <h2>Routes & transit times</h2>
+ <p class="sub">Typical times for a full truck load. Border delays can add a day or two.</p>
+ <div class="tw"><table>
+  <tr><th>From</th><th>To</th><th>Distance</th><th>Transit</th><th>Rate from</th></tr>
+  <tr><td>Dar es Salaam</td><td>Dodoma</td><td>450 km</td><td>1 day</td><td>TZS 1.2M</td></tr>
+  <tr><td>Dar es Salaam</td><td>Mwanza</td><td>1,150 km</td><td>3 days</td><td>TZS 2.8M</td></tr>
+  <tr><td>Dar es Salaam</td><td>Mbeya</td><td>840 km</td><td>2 days</td><td>TZS 2.1M</td></tr>
+  <tr><td>Dar es Salaam</td><td>Arusha</td><td>640 km</td><td>2 days</td><td>TZS 1.8M</td></tr>
+  <tr><td>Dar es Salaam</td><td>Nairobi (KE)</td><td>880 km</td><td>3 days</td><td>USD 1,400</td></tr>
+  <tr><td>Dar es Salaam</td><td>Kampala (UG)</td><td>1,500 km</td><td>5 days</td><td>USD 2,300</td></tr>
+  <tr><td>Dar es Salaam</td><td>Lusaka (ZM)</td><td>1,900 km</td><td>6 days</td><td>USD 2,900</td></tr>
+ </table></div>
+</div></section>
+
+<section id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap about">
+ <div class="pic"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=70" alt="Warehouse workers"></div>
+ <div>
+  <h2>A local company that keeps its word</h2>
+  <p class="sub" style="margin-bottom:0">We started with two trucks. Today businesses, shops and factories trust us with their cargo because we call before they have to ask.</p>
+  <ul><li>Insured cargo on every trip</li><li>Experienced, licensed drivers</li><li>Clear prices before we move</li></ul>
+  <a class="btn dark" href="#contact">Talk to us</a>
+ </div>
+</div></section>
+
+<section id="fleet"><div class="wrap">
+ <h2>Our fleet</h2>
+ <p class="sub">Well-maintained trucks serviced every 10,000 km.</p>
+ <div class="fleet">
+  <div class="card t"><div class="b"><h3>Light Trucks</h3><p>For town deliveries and small businesses.</p><ul><li>Capacity: 3 to 7 tons</li><li>Units: 20</li><li>Best for: shops, courier</li></ul></div></div>
+  <div class="card t"><div class="b"><h3>Medium Trucks</h3><p>Regional runs between big towns.</p><ul><li>Capacity: 10 to 15 tons</li><li>Units: 18</li><li>Best for: retail, FMCG</li></ul></div></div>
+  <div class="card t"><div class="b"><h3>Heavy Trailers</h3><p>Containers and long-distance cargo.</p><ul><li>Capacity: 28 to 34 tons</li><li>Units: 22</li><li>Best for: cross-border, port</li></ul></div></div>
+ </div>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+ <h2>What customers say</h2>
+ <p class="sub">From businesses we move cargo for every week.</p>
+ <div class="quotes">
+  <div class="q"><p>They delivered our stock to Mwanza a day early and nothing was damaged. We now use them every month.</p><small><b>Rehema K.</b>, Wholesale shop owner, Kariakoo</small></div>
+  <div class="q"><p>The port clearing used to take us a week. With Kasi it is done in two days and they update us on WhatsApp.</p><small><b>Peter M.</b>, Importer, Dar es Salaam</small></div>
+  <div class="q"><p>Honest prices. The quote we got is the price we paid, no surprises at the end.</p><small><b>Amina S.</b>, Construction supplier, Dodoma</small></div>
+ </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+ <h2>The people behind the trucks</h2>
+ <p class="sub">The team you will speak to when you call.</p>
+ <div class="team">
+  <div class="person"><div class="pic"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=70" alt="Operations manager"></div><b>Juma Mwakalinga</b><br><small>Operations Manager</small></div>
+  <div class="person"><div class="pic"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="Customer service"></div><b>Neema Msuya</b><br><small>Customer Service</small></div>
+  <div class="person"><div class="pic"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="Fleet supervisor"></div><b>Hassan Ally</b><br><small>Fleet Supervisor</small></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Common questions</h2>
+ <p class="sub">Quick answers before you call.</p>
+ <details><summary>How fast can you pick up my goods?</summary><p>Within Dar es Salaam we can collect the same day if you call before noon. For other regions, usually within 24 hours.</p></details>
+ <details><summary>Is my cargo insured?</summary><p>Yes, every trip is covered. We can also arrange extra cover for high-value goods.</p></details>
+ <details><summary>Can I track my truck?</summary><p>Every truck has a GPS tracker and we share location updates on WhatsApp or phone.</p></details>
+ <details><summary>How do I pay?</summary><p>Bank transfer, mobile money or cash. Regular customers can ask about monthly invoicing.</p></details>
+ <details><summary>Do you handle customs papers?</summary><p>Yes, our clearing team prepares and submits the documents for imports and exports.</p></details>
+</div></section>
+
+<div class="cta">
+ <h2>Have cargo to move this week?</h2>
+ <p>Call +255 700 000 000 or send us a request and get a quote today.</p>
+ <a class="btn" href="#contact">Request a quote</a>
+</div>
+
+<section id="contact" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap contact">
+ <div>
+  <h2>Get a quote</h2>
+  <p class="sub">Fill the form and we will reply within a few hours.</p>
+  <p>Mandela Road, Dar es Salaam<br>+255 700 000 000<br>info@kasilogistics.co.tz</p>
+ </div>
+ <form onsubmit="event.preventDefault();alert('Thank you, we will contact you soon.');this.reset()">
+  <input placeholder="Your name" required>
+  <input placeholder="Phone number" required>
+  <select><option>Road Freight</option><option>Warehousing</option><option>Port & Clearing</option></select>
+  <textarea rows="4" placeholder="What are you moving, and from where to where?"></textarea>
+  <button class="btn" type="submit">Send request</button>
+ </form>
+</div></section>
+
+<footer>
+ <div class="fcols">
+  <div><b>KASI.LOGISTICS</b>Transport, warehousing and clearing across East and Central Africa.<br><br>Mon to Sat, 7:00 to 18:00</div>
+  <div><b>Services</b><a href="#services">Road Freight</a><a href="#services">Warehousing</a><a href="#services">Port & Clearing</a><a href="#routes">Routes</a></div>
+  <div><b>Contact</b>Mandela Road, Dar es Salaam<br>+255 700 000 000<br>info@kasilogistics.co.tz</div>
+ </div>
+ &copy; 2026 Kasi Logistics. All rights reserved.
+</footer>
+
+</body>
+</html>
